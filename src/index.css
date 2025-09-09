@@ -92,3 +92,25 @@ button:focus-visible {
     left: calc(var(--height) + 2px);
   }
 }
+.CardHolder{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background-color: aliceblue;
+}
+.extensionCard{
+  border: 1px solid black;
+  padding: 10px;
+  border-radius: 5px;
+  .content{
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    .icon{
+      background-color: green;
+      aspect-ratio: 1/1;
+      border-radius: 5px;
+      display: flex;
+      justify-content: center;
+    }
+  }
+  
+}
